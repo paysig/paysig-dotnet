@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PackageId>PaySig.Server</PackageId>
+    <Version>0.2.0-beta.1</Version>
+    <Description>Server-side PaySig checkout and webhook SDK</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Authors>PaySig Technologies Ltd</Authors>
+    <Company>PaySig Technologies Ltd</Company>
+    <PackageProjectUrl>https://docs.paysig.io/sdks</PackageProjectUrl>
+    <PackageTags>paysig;payments;checkout;webhooks</PackageTags>
+    <RepositoryUrl>https://github.com/paysig/paysig-dotnet.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>
